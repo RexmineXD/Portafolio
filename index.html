@@ -1,0 +1,796 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RexmineXD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- PANTALLA DE INTRODUCCIÓN -->
+    <div class="intro" id="intro">
+
+        <button class="intro-button" id="enterButton" aria-label="Entrar al portafolio">
+            ↓
+        </button>
+
+        <div class="blue-wipe"></div>
+
+    </div>
+
+
+    <!-- PORTAFOLIO -->
+    <main class="portfolio" id="portfolio">
+
+
+        <!-- BARRA DE NAVEGACIÓN -->
+        <nav class="navbar">
+
+            <!-- BOTÓN DE MODO OSCURO: ICONO SVG DIBUJADO EN HTML -->
+            <button class="theme-toggle" id="themeToggle" type="button" aria-label="Activar modo oscuro"
+                aria-pressed="false" title="Cambiar tema">
+
+                <svg viewBox="0 0 24 24" width="27" height="27" fill="none" stroke="currentColor" stroke-width="1.8"
+                    stroke-linecap="round" stroke-linejoin="round">
+
+                    <!-- Cristal del foco -->
+                    <path d="M8 14.5
+             C7.2 13.7 6.8 12.5 6.8 11
+             A5.2 5.2 0 0 1 17.2 11
+             C17.2 12.5 16.8 13.7 16 14.5
+             C15.3 15.2 15.1 16 15 17
+             H9
+             C8.9 16 8.7 15.2 8 14.5Z" />
+
+                    <!-- Base del foco -->
+                    <path d="M9 17h6" />
+                    <path d="M9.5 19h5" />
+                    <path d="M10.5 21h3" />
+
+                </svg>
+            </button>
+
+
+            <!-- ENLACES -->
+            <div class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#ilustraciones">Ilustraciones</a>
+                <a href="#personajes">Personajes</a>
+                <a href="#sobre-mi">Sobre mí</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+
+        </nav>
+
+
+
+        <!-- PRESENTACIÓN -->
+        <section class="hero" id="inicio">
+
+            <p class="eyebrow">MI PORTAFOLIO</p>
+
+            <h1>Hola, soy [Tu nombre].</h1>
+
+            <h2>Artista y creador.</h2>
+
+            <p>
+                Bienvenido a mi espacio personal.
+            </p>
+
+        </section>
+
+
+
+        <!-- GALERÍA 1: ILUSTRACIONES -->
+        <section class="section gallery-section" id="ilustraciones">
+
+            <div class="gallery-heading">
+
+                <div>
+                    <p class="eyebrow">MIS TRABAJOS</p>
+                    <h2>Ilustraciones</h2>
+                </div>
+
+                <div class="gallery-arrows">
+
+                    <button class="gallery-arrow" data-target="gallery-illustrations" data-direction="-1"
+                        aria-label="Ver ilustraciones anteriores">
+                        &#8592;
+                    </button>
+
+                    <button class="gallery-arrow" data-target="gallery-illustrations" data-direction="1"
+                        aria-label="Ver más ilustraciones">
+                        &#8594;
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="gallery-track" id="gallery-illustrations">
+
+                <!-- ILUSTRACIÓN 1 -->
+                <article class="artwork-card">
+                    <div class="artwork-frame">
+
+                        <img src="images/ilusRW.png">
+
+                    </div>
+                    <p>RainWorld - Perspectiva</p>
+                </article>
+
+
+                <!-- ILUSTRACIÓN 2 -->
+                <article class="artwork-card">
+                    <div class="artwork-frame">
+
+                        <img src="images/ilusRW2.png">
+
+                    </div>
+                    <p>LTTM - Pincel suave</p>
+                </article>
+
+
+                <!-- ILUSTRACIÓN 3 -->
+                <article class="artwork-card">
+                    <div class="artwork-frame">
+                        <span>Tu ilustración 03</span>
+                    </div>
+                    <p>Ilustración 03</p>
+                </article>
+
+
+                <!-- ILUSTRACIÓN 4 -->
+                <article class="artwork-card">
+                    <div class="artwork-frame">
+                        <span>Tu ilustración 04</span>
+                    </div>
+                    <p>Ilustración 04</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- GALERÍA 2: PERSONAJES -->
+
+        <!-- =================================
+     ARCHIVO DE PERSONAJES
+       ================================= -->
+
+        <section class="section character-index" id="personajes">
+
+            <p class="eyebrow">ARCHIVO</p>
+            <h2>Personajes</h2>
+
+            <p class="character-index-description">
+                Explora los personajes y descubre sus historias.
+            </p>
+
+
+            <div class="character-folder-grid">
+
+                <!-- CARPETA DEL PERSONAJE 01 -->
+
+                <button class="character-folder" type="button" data-open-character="character-01" aria-haspopup="dialog"
+                    aria-controls="character-01">
+
+                    <span class="folder-visual" aria-hidden="true">
+
+                        <span class="folder-back"></span>
+
+                        <span class="folder-front"></span>
+
+                        <!-- RETRATO QUE SE ASOMA DE LA CARPETA -->
+                        <span class="folder-preview">
+                            <img src="images/personaje-01.png" alt="">
+                        </span>
+
+                    </span>
+
+                    <span class="folder-name">
+                        Nombre del personaje
+                    </span>
+
+                </button>
+
+                <!--
+        PARA AÑADIR OTRO PERSONAJE:
+        Duplica este botón.
+        Cambia character-01 por character-02.
+        Cambia el nombre y la imagen.
+        Después duplica también su ficha de personaje.
+        -->
+
+            </div>
+
+        </section>
+
+
+
+
+        <!-- GALERÍA 3: BOCETOS -->
+        <section class="section gallery-section" id="bocetos">
+
+            <div class="gallery-heading">
+
+                <div>
+                    <p class="eyebrow">PROCESO CREATIVO</p>
+                    <h2>Bocetos</h2>
+                </div>
+
+                <div class="gallery-arrows">
+
+                    <button class="gallery-arrow" data-target="gallery-sketches" data-direction="-1"
+                        aria-label="Ver bocetos anteriores">
+                        &#8592;
+                    </button>
+
+                    <button class="gallery-arrow" data-target="gallery-sketches" data-direction="1"
+                        aria-label="Ver más bocetos">
+                        &#8594;
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="gallery-track" id="gallery-sketches">
+
+                <article class="artwork-card">
+                    <div class="artwork-frame">
+                        <span>Boceto 01</span>
+                    </div>
+                    <p>Boceto 01</p>
+                </article>
+
+                <article class="artwork-card">
+                    <div class="artwork-frame">
+                        <span>Boceto 02</span>
+                    </div>
+                    <p>Boceto 02</p>
+                </article>
+
+                <article class="artwork-card">
+                    <div class="artwork-frame">
+                        <span>Boceto 03</span>
+                    </div>
+                    <p>Boceto 03</p>
+                </article>
+
+                <article class="artwork-card">
+                    <div class="artwork-frame">
+                        <span>Boceto 04</span>
+                    </div>
+                    <p>Boceto 04</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- SOBRE MÍ -->
+        <section class="section info-section" id="sobre-mi">
+
+            <p class="eyebrow">CONÓCEME</p>
+
+            <h2>Sobre mí</h2>
+
+            <p>
+                Aquí puedes escribir sobre ti, tus intereses,
+                tu estilo artístico y tus objetivos.
+            </p>
+
+        </section>
+
+
+
+        <!-- CONTACTO -->
+
+        <!-- SECCIÓN DE CONTACTO -->
+
+        <section class="section contact-section" id="contacto">
+
+            <p class="eyebrow">ENCUÉNTRAME</p>
+            <h2>Conectemos.</h2>
+
+            <!-- REDES SOCIALES -->
+            <div class="social-area">
+
+                <h3>Mis redes</h3>
+
+                <div class="social-buttons">
+
+                    <!-- INSTAGRAM: REEMPLAZA TU_USUARIO POR TU USUARIO -->
+                    <a class="social-button instagram" href="https://www.instagram.com/TU_USUARIO/" target="_blank"
+                        rel="noopener noreferrer">
+
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor"
+                                stroke-width="2" />
+                            <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2" />
+                            <circle cx="18" cy="6" r="1.2" fill="currentColor" />
+                        </svg>
+
+                        <span>Instagram</span>
+                    </a>
+
+
+                    <!-- TWITTER: REEMPLAZA TU_USUARIO POR TU USUARIO -->
+                    <a class="social-button twitter" href="https://twitter.com/TU_USUARIO/" target="_blank"
+                        rel="noopener noreferrer">
+
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill="currentColor" d="M22 5.92a8.2 8.2 0 0 1-2.36.65
+                          4.12 4.12 0 0 0 1.8-2.27
+                          8.22 8.22 0 0 1-2.6.99
+                          4.1 4.1 0 0 0-7 3.74
+                          11.64 11.64 0 0 1-8.45-4.28
+                          4.1 4.1 0 0 0 1.27 5.47
+                          4.08 4.08 0 0 1-1.86-.51
+                          v.05a4.1 4.1 0 0 0 3.29 4.02
+                          4.1 4.1 0 0 1-1.85.07
+                          4.1 4.1 0 0 0 3.83 2.85
+                          8.23 8.23 0 0 1-5.09 1.75
+                          8.35 8.35 0 0 1-.98-.06
+                          11.61 11.61 0 0 0 6.29 1.84
+                          c7.55 0 11.68-6.25 11.68-11.68
+                          l-.01-.53A8.35 8.35 0 0 0 22 5.92Z" />
+                        </svg>
+
+                        <span>Twitter</span>
+                    </a>
+
+
+                    <!-- YOUTUBE: REEMPLAZA TU_CANAL POR TU CANAL -->
+                    <a class="social-button youtube" href="https://www.youtube.com/@TU_CANAL" target="_blank"
+                        rel="noopener noreferrer">
+
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1
+                          C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5
+                          A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12
+                          s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1
+                          c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5
+                          a3 3 0 0 0 2.1-2.1C24 15.9 24 12
+                          24 12s0-3.9-.5-5.8ZM9.6 15.6V8.4
+                          l6.3 3.6-6.3 3.6Z" />
+                        </svg>
+
+                        <span>YouTube</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTACTO POR CORREO -->
+            <div class="email-area">
+
+                <h3>Contacto</h3>
+
+                <div class="email-copy-row">
+
+                    <!-- CAMBIA Test@gmail.com POR TU CORREO CUANDO QUIERAS -->
+                    <button class="copy-email-button" id="copyEmailButton" type="button" data-email="Test@gmail.com">
+
+                        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor"
+                            stroke-width="2" aria-hidden="true">
+
+                            <rect x="8" y="8" width="13" height="13" rx="2" />
+                            <path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3" />
+
+                        </svg>
+
+                        Copiar correo
+                    </button>
+
+
+                    <!-- MENSAJE QUE APARECE AL COPIAR -->
+                    <span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite" hidden>
+
+                        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+
+                            <path d="m5 12 4 4L19 6" />
+
+                        </svg>
+
+                        <span class="copy-feedback-text">Copiado</span>
+
+                    </span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+
+        <footer>
+            © 2026 - Mi Portafolio
+        </footer>
+
+    </main>
+
+    <!-- =========================================
+     FICHA COMPLETA DEL PERSONAJE 01
+========================================= -->
+
+    <div class="character-view" id="character-01" role="dialog" aria-modal="true" aria-hidden="true"
+        aria-label="Ficha del personaje">
+
+        <!-- BOTÓN PARA CERRAR LA CARPETA -->
+
+        <button class="character-view-close" type="button" aria-label="Cerrar ficha">
+            &times;
+        </button>
+
+
+        <!-- PÁGINA CON SCROLL VERTICAL -->
+
+        <div class="character-page">
+
+
+            <!-- =================================
+             NOMBRE, BIOGRAFÍA Y RETRATO
+        ================================== -->
+
+            <header class="character-header">
+
+                <div class="character-biography">
+
+                    <p class="eyebrow">ARCHIVO DE PERSONAJE</p>
+
+                    <h1>Nombre del personaje</h1>
+
+                    <h2>Biografía</h2>
+
+                    <!-- ESCRIBE AQUÍ LA HISTORIA DEL PERSONAJE -->
+
+                    <p>
+                        Escribe aquí una biografía extensa del personaje.
+
+                        Puedes incluir su historia, personalidad,
+                        pasado, motivaciones, objetivos, relaciones
+                        y cualquier otro detalle que consideres importante.
+                    </p>
+
+                    <p>
+                        Puedes separar la biografía en varios párrafos
+                        para que resulte más cómoda de leer.
+                    </p>
+
+                </div>
+
+
+                <!-- RETRATO PRINCIPAL -->
+
+                <figure class="character-main-image">
+
+                    <img src="images/personaje-01.png" alt="Retrato principal del personaje">
+
+                    <figcaption>
+                        Retrato principal
+                    </figcaption>
+
+                </figure>
+
+            </header>
+
+
+
+            <!-- =================================
+             EXPRESIONES
+        ================================== -->
+
+            <section class="gallery-section character-gallery-section">
+
+                <div class="gallery-heading">
+
+                    <div>
+                        <p class="eyebrow">ROSTRO Y PERSONALIDAD</p>
+                        <h2>Expresiones</h2>
+                    </div>
+
+                    <div class="gallery-arrows">
+
+                        <button class="gallery-arrow" data-direction="-1" aria-label="Expresiones anteriores">
+                            &#8592;
+                        </button>
+
+                        <button class="gallery-arrow" data-direction="1" aria-label="Más expresiones">
+                            &#8594;
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="gallery-track character-track" id="character-01-expressions">
+
+                    <!-- EXPRESIÓN 01 -->
+                    <article class="artwork-card">
+                        <div class="artwork-frame">
+                            <img src="images/personaje-01-expresion-01.png" alt="Expresión neutral">
+                        </div>
+                    </article>
+
+                    <!-- EXPRESIÓN 02 -->
+                    <article class="artwork-card">
+                        <div class="artwork-frame">
+                            <img src="images/personaje-01-expresion-02.png" alt="Expresión feliz">
+                        </div>
+                    </article>
+
+                    <!-- EXPRESIÓN 03 -->
+                    <article class="artwork-card">
+                        <div class="artwork-frame">
+                            <img src="images/personaje-01-expresion-03.png" alt="Expresión enojada">
+                        </div>
+                    </article>
+
+                    <!-- EXPRESIÓN 04 -->
+                    <article class="artwork-card">
+                        <div class="artwork-frame">
+                            <img src="images/personaje-01-expresion-04.png" alt="Expresión triste">
+                        </div>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================
+             CONCEPTOS TEMPRANOS
+        ================================== -->
+
+            <section class="gallery-section character-gallery-section">
+
+                <div class="gallery-heading">
+
+                    <div>
+                        <p class="eyebrow">DESARROLLO VISUAL</p>
+                        <h2>Conceptos tempranos</h2>
+                    </div>
+
+                    <div class="gallery-arrows">
+
+                        <button class="gallery-arrow" data-direction="-1" aria-label="Conceptos anteriores">
+                            &#8592;
+                        </button>
+
+                        <button class="gallery-arrow" data-direction="1" aria-label="Más conceptos">
+                            &#8594;
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="gallery-track character-track" id="character-01-concepts">
+
+                    <article class="artwork-card">
+                        <div class="artwork-frame">
+                            <img src="images/personaje-01-concepto-01.png" alt="Primer concepto del personaje">
+                        </div>
+                    </article>
+
+                    <article class="artwork-card">
+                        <div class="artwork-frame">
+                            <img src="images/personaje-01-concepto-02.png" alt="Segundo concepto del personaje">
+                        </div>
+                    </article>
+
+                    <article class="artwork-card">
+                        <div class="artwork-frame">
+                            <img src="images/personaje-01-concepto-03.png" alt="Tercer concepto del personaje">
+                        </div>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================
+             BOCETOS
+        ================================== -->
+
+            <section class="gallery-section character-gallery-section">
+
+                <div class="gallery-heading">
+
+                    <div>
+                        <p class="eyebrow">PROCESO CREATIVO</p>
+                        <h2>Bocetos</h2>
+                    </div>
+
+                    <div class="gallery-arrows">
+
+                        <button class="gallery-arrow" data-direction="-1" aria-label="Bocetos anteriores">
+                            &#8592;
+                        </button>
+
+                        <button class="gallery-arrow" data-direction="1" aria-label="Más bocetos">
+                            &#8594;
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="gallery-track character-track" id="character-01-sketches">
+
+                    <article class="artwork-card">
+                        <div class="artwork-frame">
+                            <img src="images/personaje-01-boceto-01.png" alt="Primer boceto">
+                        </div>
+                    </article>
+
+                    <article class="artwork-card">
+                        <div class="artwork-frame">
+                            <img src="images/personaje-01-boceto-02.png" alt="Segundo boceto">
+                        </div>
+                    </article>
+
+                    <article class="artwork-card">
+                        <div class="artwork-frame">
+                            <img src="images/personaje-01-boceto-03.png" alt="Tercer boceto">
+                        </div>
+                    </article>
+
+                    <article class="artwork-card">
+                        <div class="artwork-frame">
+                            <img src="images/personaje-01-boceto-04.png" alt="Cuarto boceto">
+                        </div>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================
+             GALERÍA GENERAL
+        ================================== -->
+
+            <section class="gallery-section character-gallery-section">
+
+                <div class="gallery-heading">
+
+                    <div>
+                        <p class="eyebrow">COLECCIÓN COMPLETA</p>
+                        <h2>Galería</h2>
+                    </div>
+
+                    <div class="gallery-arrows">
+
+                        <button class="gallery-arrow" data-direction="-1" aria-label="Galería anterior">
+                            &#8592;
+                        </button>
+
+                        <button class="gallery-arrow" data-direction="1" aria-label="Más ilustraciones">
+                            &#8594;
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!--
+            AQUÍ PUEDES AGREGAR TODAS LAS ILUSTRACIONES
+            GENERALES DEL PERSONAJE.
+
+            PUEDES DUPLICAR LOS BLOQUES artwork-card.
+            -->
+
+                <div class="gallery-track character-track" id="character-01-gallery">
+
+                    <article class="artwork-card">
+                        <div class="artwork-frame">
+                            <img src="images/personaje-01-galeria-01.png" alt="Ilustración general 01">
+                        </div>
+                    </article>
+
+                    <article class="artwork-card">
+                        <div class="artwork-frame">
+                            <img src="images/personaje-01-galeria-02.png" alt="Ilustración general 02">
+                        </div>
+                    </article>
+
+                    <article class="artwork-card">
+                        <div class="artwork-frame">
+                            <img src="images/personaje-01-galeria-03.png" alt="Ilustración general 03">
+                        </div>
+                    </article>
+
+                    <article class="artwork-card">
+                        <div class="artwork-frame">
+                            <img src="images/personaje-01-galeria-04.png" alt="Ilustración general 04">
+                        </div>
+                    </article>
+
+                    <article class="artwork-card">
+                        <div class="artwork-frame">
+                            <img src="images/personaje-01-galeria-05.png" alt="Ilustración general 05">
+                        </div>
+                    </article>
+
+                    <article class="artwork-card">
+                        <div class="artwork-frame">
+                            <img src="images/personaje-01-galeria-06.png" alt="Ilustración general 06">
+                        </div>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <footer>
+                Archivo de personaje - Nombre del personaje
+            </footer>
+
+        </div>
+
+    </div>
+
+
+    <!-- VISOR DE ILUSTRACIONES (LIGHTBOX) -->
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+
+        <!-- Botón para cerrar -->
+        <button class="lightbox-close" id="lightboxClose" aria-label="Cerrar imagen">
+            &times;
+        </button>
+
+        <!-- Imagen anterior -->
+        <button class="lightbox-arrow lightbox-prev" id="lightboxPrev" aria-label="Ilustración anterior" hidden>
+            &#8592;
+        </button>
+
+        <!-- Imagen ampliada -->
+        <figure class="lightbox-content">
+
+            <img src="" alt="" id="lightboxImage">
+
+            <figcaption id="lightboxCaption"></figcaption>
+
+        </figure>
+
+        <!-- Imagen siguiente -->
+        <button class="lightbox-arrow lightbox-next" id="lightboxNext" aria-label="Siguiente ilustración" hidden>
+            &#8594;
+        </button>
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
