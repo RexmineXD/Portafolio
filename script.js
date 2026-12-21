@@ -507,12 +507,14 @@ characterViews.forEach((view) => {
 
 
 /* =====================================
-   6. FORMULARIO DE CONTACTO
+   6. FORMULARIO DE CONTACTO - WEB3FORMS
 ===================================== */
 
 const contactForm = document.getElementById("contactForm");
 const contactSubmit = document.getElementById("contactSubmit");
 const contactFormStatus = document.getElementById("contactFormStatus");
+
+const WEB3FORMS_ENDPOINT = "https://api.web3forms.com/submit";
 
 
 function setContactStatus(message, isError = false) {
@@ -532,8 +534,8 @@ contactForm.addEventListener("submit", async (event) => {
     const formData = new FormData(contactForm);
     const payload = Object.fromEntries(formData.entries());
 
-    // Si un bot rellena el campo trampa, no se envía nada.
-    if (payload._honey) return;
+    // Si un bot marca el campo trampa, descartamos el envío.
+    if (payload.botcheck) return;
 
     const originalButtonText = contactSubmit.querySelector("span").textContent;
 
@@ -543,7 +545,7 @@ contactForm.addEventListener("submit", async (event) => {
 
     try {
 
-        const response = await fetch(contactForm.action, {
+        const response = await fetch(WEB3FORMS_ENDPOINT, {
             method: "POST",
             headers: {
                 "Content-Type": "application/json",
@@ -555,17 +557,17 @@ contactForm.addEventListener("submit", async (event) => {
         const result = await response.json();
 
         if (!response.ok || result.success === false || result.success === "false") {
-            throw new Error(result.message || "El servicio no pudo aceptar el mensaje.");
+            throw new Error(result.message || "Web3Forms no pudo aceptar el mensaje.");
         }
 
         contactForm.reset();
-        setContactStatus("¡Mensaje enviado! Gracias por escribirme.");
+        setContactStatus("¡Mensaje enviado correctamente! Gracias por escribirme.");
 
     } catch (error) {
 
         console.error("Error al enviar el formulario:", error);
         setContactStatus(
-            "No se pudo enviar el mensaje. Inténtalo nuevamente en unos minutos.",
+            "No se pudo enviar el mensaje. Comprueba tu conexión e inténtalo nuevamente.",
             true
         );
 
