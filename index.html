@@ -380,21 +380,25 @@
                 <h3>Envíame un mensaje</h3>
 
                 <!--
-                    FormSubmit recibe el formulario y envía los datos por correo.
-                    La primera vez tendrás que confirmar el correo receptor.
+                    Web3Forms procesa el formulario y envía el mensaje
+                    al correo asociado a esta Access Key.
                     El envío AJAX mantiene al visitante en esta misma página.
                 -->
                 <form
                     class="contact-form"
                     id="contactForm"
-                    action="https://formsubmit.co/ajax/rexminexd.contacto@gmail.com"
+                    action="https://api.web3forms.com/submit"
                     method="POST">
 
-                    <input type="hidden" name="_subject"
+                    <!-- Access Key de Web3Forms. Está diseñada para usarse en el frontend. -->
+                    <input type="hidden" name="access_key"
+                           value="56f72749-ddf1-4a99-b9b6-658415b55325">
+
+                    <input type="hidden" name="subject"
                            value="Nuevo mensaje desde el portafolio de RexmineXD">
 
-                    <!-- Campo trampa antispam: los visitantes no deben rellenarlo. -->
-                    <input class="form-honeypot" type="text" name="_honey"
+                    <!-- Honeypot antispam de Web3Forms: debe permanecer vacío. -->
+                    <input class="form-honeypot" type="checkbox" name="botcheck"
                            tabindex="-1" autocomplete="off" aria-hidden="true">
 
                     <div class="contact-form-fields">
